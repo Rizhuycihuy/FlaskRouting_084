@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Courier New', monospace;
+  background: #173c32;
+  background-image:
+    radial-gradient(circle, rgba(255, 255, 255, 0.7) 1px, transparent 2px),
+    radial-gradient(circle, rgba(255, 255, 255, 0.5) 1px, transparent 2px);
+  background-size:
+    50px 50px,
+    80px 80px;
+  background-position:
+    0 0,
+    25px 30px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: '●  ✦  ●  ✦  ●  ✦  ●  ✦  ●  ✦  ●';
+  position: fixed;
+  top: 15px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  color: #e8c65a;
+  font-size: 24px;
+  letter-spacing: 8px;
+  text-shadow: 0 0 8px #e8c65a;
+}
+
+body::after {
+  content: '❄  ★  ❄  ★  ❄  ★  ❄';
+  position: fixed;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+  color: #f5e8b5;
+  font-size: 18px;
+  letter-spacing: 8px;
+}
+
+.login-container {
+  position: relative;
+  background: #eee4c8;
+  padding: 35px;
+  width: 350px;
+  border: 3px solid #493b2a;
+  border-radius: 0;
+  box-shadow: 8px 8px 0px #493b2a;
+}
+
+.login-container::after {
+  content: '🎅';
+  position: absolute;
+  top: -55px;
+  right: -25px;
+  font-size: 55px;
+  transform: rotate(10deg);
+  filter: drop-shadow(3px 3px 2px rgba(0, 0, 0, 0.3));
+}
+
+h2 {
+  text-align: center;
+  color: #315c3b;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+p {
+  color: #493b2a;
+  font-size: 14px;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+input[type='text'] {
+  width: 100%;
+  padding: 12px;
+  background: #f9f3df;
+  border: 2px solid #493b2a;
+  border-radius: 0;
+  outline: none;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  color: #315c3b;
+}
+
+input[type='text']:focus {
+  background: #fffbea;
+  border-color: #315c3b;
+  box-shadow: 3px 3px 0px #315c3b;
+}
+
+input[type='submit'] {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #315c3b;
+  color: #f9f3df;
+  border: 2px solid #493b2a;
+  border-radius: 0;
+  font-family: 'Courier New', monospace;
+  font-size: 15px;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+input[type='submit']:hover {
+  background: #24452d;
+  color: #fffbea;
+  box-shadow: 3px 3px 0px #a83232;
+}
+
+@media (max-width: 400px) {
+  .login-container {
+    width: 90%;
+    padding: 35px 25px;
+  }
+
+  body::before {
+    font-size: 16px;
+    letter-spacing: 3px;
+  }
+
+  body::after {
+    font-size: 14px;
+    letter-spacing: 4px;
+  }
+}
